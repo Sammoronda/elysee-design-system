@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kpi-card",
+  "type": "registry:ui",
+  "description": "KPI metric card with animated number, eyebrow label, Gold accent",
+  "files": [
+    {
+      "path": "components/ui/kpi-card.tsx",
+      "content": "'use client'\nimport * as React from 'react'\nimport { cn } from '@/lib/utils'\n\ninterface KpiCardProps {\n  label: string\n  value: string | number\n  unit?: string\n  description?: string\n  trend?: 'up' | 'down' | 'neutral'\n  trendValue?: string\n  className?: string\n  animate?: boolean\n  style?: React.CSSProperties\n}\n\nexport function KpiCard({\n  label,\n  value,\n  unit,\n  description,\n  trend,\n  trendValue,\n  className,\n  animate = true,\n  style,\n}: KpiCardProps) {\n  return (\n    <div\n      className={cn('flex flex-col gap-1 rounded-lg border p-6', className)}\n      style={{\n        backgroundColor: 'var(--card)',\n        borderColor: 'var(--border)',\n        /* Atmospheric KPI gradient */\n        background: 'linear-gradient(135deg, var(--card) 0%, color-mix(in srgb, var(--card) 90%, var(--accent) 10%) 100%)',\n        ...style,\n      }}\n    >\n      {/* Eyebrow label */}\n      <p\n        className=\"text-[10px] font-semibold uppercase tracking-widest\"\n        style={{ color: 'var(--accent)', letterSpacing: '0.12em' }}\n      >\n        {label}\n      </p>\n\n      {/* Value */}\n      <div className=\"flex items-baseline gap-1\">\n        <span\n          className={cn(\n            'text-3xl font-bold tabular-nums',\n            animate && 'transition-all duration-500'\n          )}\n          style={{\n            color: 'var(--accent)',\n            fontFamily: 'var(--font-mono, monospace)',\n          }}\n        >\n          {value}\n        </span>\n        {unit && (\n          <span className=\"text-sm\" style={{ color: 'var(--muted-foreground)' }}>\n            {unit}\n          </span>\n        )}\n      </div>\n\n      {/* Trend */}\n      {trend && trendValue && (\n        <span\n          className=\"flex items-center gap-0.5 text-xs font-medium\"\n          style={{\n            color:\n              trend === 'up'\n                ? 'var(--e-success, #10B981)'\n                : trend === 'down'\n                ? 'var(--destructive)'\n                : 'var(--muted-foreground)',\n          }}\n        >\n          {trend === 'up' ? '\\u25b2' : trend === 'down' ? '\\u25bc' : '\\u2014'} {trendValue}\n        </span>\n      )}\n\n      {/* Description */}\n      {description && (\n        <p className=\"text-xs\" style={{ color: 'var(--muted-foreground)' }}>\n          {description}\n        </p>\n      )}\n    </div>\n  )\n}\n",
+      "type": "registry:component",
+      "target": "components/ui/kpi-card.tsx"
+    }
+  ]
+}

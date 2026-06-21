@@ -12,8 +12,5 @@
   "aliases": {
     "components": "@/components",
     "utils": "@/lib/utils"
-  },
-  "registries": {
-    "@elysee": "https://raw.githubusercontent.com/Sammoronda/elysee-design-system/main/registry.json"
   }
 }
