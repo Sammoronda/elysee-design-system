@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* ===== Élysée Maison primitives ===== */
+@layer base {
+  :root {
+    /* ============ NEUTRAL SCALE ============ */
+    --e-neutral-50:  #F8F9FB;  --e-neutral-100: #F1F3F7;
+    --e-neutral-200: #E4E7EF;  --e-neutral-300: #CDD2E0;
+    --e-neutral-400: #9AA3B8;  --e-neutral-500: #6B758E;
+    --e-neutral-600: #4A5268;  --e-neutral-700: #333A4F;
+    --e-neutral-800: #1E2435;  --e-neutral-900: #131825;
+    --e-neutral-950: #0B0E18;
+
+    /* ============ GOLD SCALE — GRAVITAS ============ */
+    --e-gold-bright: #ddb967;
+    --e-gold:        #c9a961;
+    --e-gold-deep:   #b08d3b;
+
+    /* ============ INDIGO SCALE — CRM ============ */
+    --e-indigo-400: #8189FF;  --e-indigo-500: #6366F1;
+    --e-indigo-600: #4F46E5;  --e-indigo-700: #4338CA;
+
+    /* ============ NAVY SCALE ============ */
+    --e-navy:        #0a1628;
+    --e-navy-medium: #1a2f4a;  --e-navy-light: #2d4a6b;
+
+    /* ============ CYAN SCALE — DD ============ */
+    --e-cyan-500: #06B6D4;  --e-cyan-600: #0891B2;
+
+    /* ============ SEMANTIC ============ */
+    --e-success: #10B981;  --e-warning: #F59E0B;
+    --e-error:   #EF4444;  --e-info:    #3B82F6;
+
+    /* ============ AGENT IDENTITY ============ */
+    --e-agent-cos:   #8B5CF6;
+    --e-agent-dd:    #06B6D4;
+    --e-agent-scout: #F59E0B;
+
+    /* ============ SPACING (8px grid) ============ */
+    --e-space-1: 4px;  --e-space-2: 8px;  --e-space-3: 12px;
+    --e-space-4: 16px; --e-space-6: 24px; --e-space-8: 32px;
+
+    /* ============ RADIUS ============ */
+    --e-radius-sm: 4px; --e-radius-md: 8px; --e-radius-lg: 12px;
+  }
+}
+
+/* ===== CRM Dark Theme ===== */
+[data-theme="elysee-crm"],
+.theme-elysee-crm {
+  --background: var(--e-neutral-950);
+  --foreground: var(--e-neutral-50);
+  --card: var(--e-neutral-900);
+  --card-foreground: var(--e-neutral-50);
+  --popover: var(--e-neutral-900);
+  --popover-foreground: var(--e-neutral-50);
+  --primary: var(--e-indigo-500);
+  --primary-foreground: #FFFFFF;
+  --secondary: var(--e-neutral-800);
+  --secondary-foreground: var(--e-neutral-100);
+  --muted: var(--e-neutral-800);
+  --muted-foreground: var(--e-neutral-400);
+  --accent: var(--e-gold);
+  --accent-foreground: var(--e-neutral-950);
+  --destructive: var(--e-error);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--e-neutral-800);
+  --input: var(--e-neutral-800);
+  --ring: var(--e-indigo-500);
+  --radius: 0.5rem;
+  color-scheme: dark;
+
+  --agent-cos: var(--e-agent-cos);
+  --agent-dd: var(--e-agent-dd);
+  --agent-scout: var(--e-agent-scout);
+
+  --bg-gradient: radial-gradient(ellipse at 80% 20%, rgba(99,102,241,0.08) 0%, var(--e-neutral-950) 60%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--background, #0B0E18);
+  color: var(--foreground, #F8F9FB);
+  font-family: var(--font-sans, Arial, Helvetica, sans-serif);
+}

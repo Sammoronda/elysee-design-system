@@ -1,0 +1,40 @@
+/* Élysée Investor Portal Theme — Navy + Gold, Light mode */
+@import url('./primitives.css');
+
+[data-theme="elysee-investor"],
+.theme-elysee-investor {
+  --background: #FAFAF8;
+  --foreground: var(--e-navy);
+  --card: #FFFFFF;
+  --card-foreground: var(--e-navy);
+  --popover: #FFFFFF;
+  --popover-foreground: var(--e-navy);
+  --primary: var(--e-navy);
+  --primary-foreground: #F5F3EE;
+  --secondary: #F5F3EE;
+  --secondary-foreground: var(--e-navy);
+  --muted: #F5F3EE;
+  --muted-foreground: #7a8fa8;
+  --accent: var(--e-gold-bright);
+  --accent-foreground: var(--e-navy);
+  --destructive: var(--e-error);
+  --destructive-foreground: #FFFFFF;
+  --border: #E8E3D9;
+  --input: #E8E3D9;
+  --ring: var(--e-gold);
+  --radius: 0.5rem;
+  color-scheme: light;
+
+  /* Portal-specific surfaces */
+  --ip-bg: #FAFAF8;
+  --ip-surface: #FFFFFF;
+  --ip-surface-subtle: #F5F3EE;
+  --ip-surface-navy: #0a1628;
+  --ip-border-navy: rgba(201,169,97,0.2);
+  --ip-gold-wash: rgba(201,169,97,0.08);
+  --ip-text-on-navy: #F5F3EE;
+  --ip-text-muted: #7a8fa8;
+
+  /* Atmospheric gradient for navy sections */
+  --bg-gradient-navy: radial-gradient(ellipse at 80% 20%, rgba(201,169,97,0.08) 0%, #0a1628 60%);
+}

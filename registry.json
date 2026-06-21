@@ -1,0 +1,127 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "elysee",
+  "homepage": "https://github.com/Sammoronda/elysee-design-system",
+  "items": [
+    {
+      "name": "primitives",
+      "type": "registry:style",
+      "description": "Élysée Maison primitive token layer — raw color and spacing scales",
+      "files": [
+        { "path": "registry/tokens/primitives.css", "type": "registry:style" }
+      ]
+    },
+    {
+      "name": "fonts",
+      "type": "registry:lib",
+      "description": "Geist + Geist Mono + Aleo font configuration via next/font",
+      "files": [
+        { "path": "registry/tokens/fonts.ts", "type": "registry:lib" }
+      ]
+    },
+    {
+      "name": "crm-dark",
+      "type": "registry:theme",
+      "description": "CRM theme — Indigo + Gold, dark default",
+      "files": [
+        { "path": "registry/themes/crm-dark.css", "type": "registry:style" }
+      ]
+    },
+    {
+      "name": "investor-navy",
+      "type": "registry:theme",
+      "description": "Investor Portal theme — Navy + Gold, light mode",
+      "files": [
+        { "path": "registry/themes/investor-navy.css", "type": "registry:style" }
+      ]
+    },
+    {
+      "name": "dd-cyan",
+      "type": "registry:theme",
+      "description": "DD Portal theme — Cyan + Gold, dark only",
+      "files": [
+        { "path": "registry/themes/dd-cyan.css", "type": "registry:style" }
+      ]
+    },
+    {
+      "name": "source-badge",
+      "type": "registry:ui",
+      "description": "Evidence source badge with icon, source name, date — clickable",
+      "files": [
+        { "path": "registry/ui/source-badge.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "kpi-card",
+      "type": "registry:ui",
+      "description": "KPI metric card with animated number, eyebrow label, Gold accent",
+      "files": [
+        { "path": "registry/ui/kpi-card.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "agent-status-chip",
+      "type": "registry:ui",
+      "description": "Agent running indicator with pulse animation (magicui pattern)",
+      "files": [
+        { "path": "registry/ui/agent-status-chip.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "sensitivity-slider",
+      "type": "registry:ui",
+      "description": "Range slider with Gold thumb and live delta display",
+      "files": [
+        { "path": "registry/ui/sensitivity-slider.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "finding-item",
+      "type": "registry:ui",
+      "description": "DD finding with severity left-border color (critical/major/minor/positive)",
+      "files": [
+        { "path": "registry/ui/finding-item.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "eyebrow-label",
+      "type": "registry:ui",
+      "description": "10px uppercase category label with letter-spacing for card rhythm",
+      "files": [
+        { "path": "registry/ui/eyebrow-label.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "confidential-watermark",
+      "type": "registry:ui",
+      "description": "Transparent overlay watermark layer for documents",
+      "files": [
+        { "path": "registry/ui/confidential-watermark.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "kpi-band",
+      "type": "registry:block",
+      "description": "Row of 4-5 KPI cards, responsive layout",
+      "files": [
+        { "path": "registry/blocks/kpi-band.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "document-viewer",
+      "type": "registry:block",
+      "description": "PDF.js document viewer with anti-download and watermark layer",
+      "files": [
+        { "path": "registry/blocks/document-viewer.tsx", "type": "registry:component" }
+      ]
+    },
+    {
+      "name": "qa-thread",
+      "type": "registry:block",
+      "description": "Onyx-powered streaming Q&A thread with source badges",
+      "files": [
+        { "path": "registry/blocks/qa-thread.tsx", "type": "registry:component" }
+      ]
+    }
+  ]
+}

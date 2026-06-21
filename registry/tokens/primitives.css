@@ -1,0 +1,44 @@
+@layer base {
+  :root {
+    /* ============ NEUTRAL SCALE ============ */
+    --e-neutral-50:  #F8F9FB;  --e-neutral-100: #F1F3F7;
+    --e-neutral-200: #E4E7EF;  --e-neutral-300: #CDD2E0;
+    --e-neutral-400: #9AA3B8;  --e-neutral-500: #6B758E;
+    --e-neutral-600: #4A5268;  --e-neutral-700: #333A4F;
+    --e-neutral-800: #1E2435;  --e-neutral-900: #131825;
+    --e-neutral-950: #0B0E18;
+
+    /* ============ GOLD SCALE — GRAVITAS ============ */
+    /* Gold appears ONLY on financial numbers, never on interactive elements */
+    --e-gold-bright: #ddb967;  /* Highlight, Hover, KPI values */
+    --e-gold:        #c9a961;  /* Primary Gold */
+    --e-gold-deep:   #b08d3b;  /* Pressed, Shadow-Accent */
+
+    /* ============ INDIGO SCALE — CRM interaction ============ */
+    --e-indigo-400: #8189FF;  --e-indigo-500: #6366F1;
+    --e-indigo-600: #4F46E5;  --e-indigo-700: #4338CA;
+
+    /* ============ NAVY SCALE — Investor Portal ============ */
+    --e-navy:        #0a1628;  /* Parisian private bank */
+    --e-navy-medium: #1a2f4a;  --e-navy-light: #2d4a6b;
+
+    /* ============ CYAN SCALE — DD identity ============ */
+    --e-cyan-500: #06B6D4;  --e-cyan-600: #0891B2;
+
+    /* ============ SEMANTIC ============ */
+    --e-success: #10B981;  --e-warning: #F59E0B;
+    --e-error:   #EF4444;  --e-info:    #3B82F6;
+
+    /* ============ AGENT IDENTITY ============ */
+    --e-agent-cos:   #8B5CF6;  /* Violet — CoS */
+    --e-agent-dd:    #06B6D4;  /* Cyan — DD agents */
+    --e-agent-scout: #F59E0B;  /* Amber — SCOUT */
+
+    /* ============ SPACING (8px grid) ============ */
+    --e-space-1: 4px;  --e-space-2: 8px;  --e-space-3: 12px;
+    --e-space-4: 16px; --e-space-6: 24px; --e-space-8: 32px;
+
+    /* ============ RADIUS ============ */
+    --e-radius-sm: 4px; --e-radius-md: 8px; --e-radius-lg: 12px;
+  }
+}

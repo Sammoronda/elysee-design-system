@@ -1,0 +1,13 @@
+{
+  "name": "@elysee/design-system",
+  "version": "1.0.0",
+  "description": "Élysée Maison shadcn registry — shared design system for CRM, Investor Portal & DD Portal",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "build": "echo 'Registry is static — no build step required'",
+    "validate": "node scripts/validate-registry.js"
+  },
+  "keywords": ["elysee", "design-system", "shadcn", "registry", "tailwind"],
+  "license": "UNLICENSED"
+}

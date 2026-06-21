@@ -1,0 +1,68 @@
+/* Élysée DD Portal Theme — Cyan + Gold, Dark only */
+@import url('./primitives.css');
+
+[data-theme="elysee-dd"],
+.theme-elysee-dd {
+  --background: #0A0C14;
+  --foreground: #F9FAFB;
+  --card: #111827;
+  --card-foreground: #F9FAFB;
+  --popover: #111827;
+  --popover-foreground: #F9FAFB;
+  --primary: var(--e-cyan-500);
+  --primary-foreground: #FFFFFF;
+  --secondary: #1F2937;
+  --secondary-foreground: #F9FAFB;
+  --muted: #1F2937;
+  --muted-foreground: #6B7280;
+  --accent: var(--e-gold);
+  --accent-foreground: #0A0C14;
+  --destructive: var(--e-error);
+  --destructive-foreground: #FFFFFF;
+  --border: #1F2937;
+  --input: #1F2937;
+  --ring: var(--e-cyan-500);
+  --radius: 0.5rem;
+  color-scheme: dark;
+
+  /* DD-specific tokens */
+  --dd-cyan: #06B6D4;
+  --dd-cyan-dim: #0891B2;
+  --dd-cyan-bg: rgba(6,182,212,0.08);
+  --dd-cyan-ring: rgba(6,182,212,0.25);
+  --dd-sidebar-bg: #0D1117;
+  --dd-border-subtle: #111827;
+
+  /* Finding severity */
+  --dd-finding-critical: #EF4444;
+  --dd-finding-major: #F59E0B;
+  --dd-finding-minor: #6B7280;
+  --dd-finding-positive: #10B981;
+
+  /* Verdict colors */
+  --dd-verdict-invest: #10B981;
+  --dd-verdict-pass: #EF4444;
+  --dd-verdict-refer: #F59E0B;
+  --dd-verdict-pending: #6B7280;
+
+  /* Atmospheric background with cyan glow */
+  --bg-gradient: radial-gradient(ellipse at 10% 80%, rgba(6,182,212,0.04) 0%, #0A0C14 50%);
+}
+
+/* Finding severity utilities */
+.finding-critical {
+  border-left: 3px solid #EF4444;
+  background: rgba(239,68,68,0.05);
+}
+.finding-major {
+  border-left: 3px solid #F59E0B;
+  background: rgba(245,158,11,0.05);
+}
+.finding-minor {
+  border-left: 3px solid #6B7280;
+  background: transparent;
+}
+.finding-positive {
+  border-left: 3px solid #10B981;
+  background: rgba(16,185,129,0.05);
+}
