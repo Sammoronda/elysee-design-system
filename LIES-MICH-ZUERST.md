@@ -17,6 +17,7 @@ Verschoben nach `archiv/veraltete-tokens-20260904/` (nicht geloescht):
 | `registry/themes/dd-cyan.css` | Cyan — stillgelegt |
 | `registry/themes/investor-navy.css` | Altgold `#c9a961`/`#ddb967`/`#b08d3b` |
 | `registry.json`, `r/` | Manifest zeigte auf die obigen Eintraege |
+| **`registry/` komplett** (11 Komponenten) | **25 hartkodierte Hex direkt im TSX** — `#0a1628`, `#c9a961`, `#06B6D4`, Tailwind-Grelltoene. Die Komponenten brachen die SSOT-Regel „kein Hex im Code" selbst; wer sie kopiert haette, haette die Falschfarben mitkopiert |
 
 Die wichtigsten Kollisionen im Einzelnen:
 
@@ -42,6 +43,9 @@ Der **Neuaufbau der Registry gegen die SSOT** — `primitives.css`, `base-light.
 `base-dark.css` und die vier Portal-Themes laut `DESIGN-SYSTEM-FOUNDATION` Paragraf 1.
 Bis dahin gibt ein `shadcn add` aus diesem Repo einen klaren Fehler statt stiller
 Falschfarben. Das ist Absicht.
+
+**Auch `README.md` ist ueberholt** — sie zeigt in ihren Beispielen noch `#c9a961`,
+`#6366F1`, `#06B6D4`. Nicht als Anleitung verwenden; sie wird beim Neuaufbau ersetzt.
 
 **Das Repo selbst wird nicht geloescht** — die SSOT fuehrt es in Paragraf 1, Paragraf 6a und
 Paragraf 8 als Zielort. Dass es heute niemand zieht, heisst „noch nicht angeschlossen",

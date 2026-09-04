@@ -1,3 +1,5 @@
+> ⛔ **UEBERHOLT (04.09.2026).** Die Beispiele unten zeigen alte Farbwerte (`#c9a961`, `#6366F1`, `#06B6D4`). Nicht verwenden — siehe `LIES-MICH-ZUERST.md`.
+
 # Élysée Maison Design System
 
 Shared shadcn registry for CRM, Investor Portal, and DD Portal. Single source of truth for tokens, theme presets, and custom components.
