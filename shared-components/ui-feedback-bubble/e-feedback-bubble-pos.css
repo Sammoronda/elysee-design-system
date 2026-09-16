@@ -1,0 +1,31 @@
+/* UiFeedbackBubble — Positions-Aussparung (ELY-11647, folgt ELY-11646).
+   In JEDES Produkt-`globals.css` (oder ein eigenes importiertes Sheet)
+   uebernehmen. Zwei Variablen, Voreinstellung 0px:
+     --e-bottom-nav-h    Hoehe der mobilen unteren Navigationsleiste, falls
+                          vorhanden — die eigene BottomNav-Komponente setzt
+                          diesen Wert per `document.documentElement.style
+                          .setProperty(...)`, sobald sie montiert ist (siehe
+                          elysee-crm frontend/components/layout/BottomNav.tsx,
+                          ELY-11646, als Vorlage).
+     --e-chat-sidebar-w  Breite eines rechten Assistenten-/Chat-Bereichs auf
+                          Desktop, falls vorhanden — analog von der eigenen
+                          Sidebar-Komponente gesetzt.
+   Produkte OHNE eine der beiden Nachbarn lassen die Variable einfach bei
+   0px — die Bubble faellt dann automatisch auf den 16px-Standardabstand
+   zurueck, ohne dass diese Datei angepasst werden muss. */
+:root {
+  --e-bottom-nav-h: 0px;
+  --e-chat-sidebar-w: 0px;
+}
+
+.e-feedback-bubble-pos {
+  right: 1rem;
+  bottom: calc(1rem + var(--e-bottom-nav-h) + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 768px) {
+  .e-feedback-bubble-pos {
+    bottom: 1rem;
+    right: calc(1rem + var(--e-chat-sidebar-w));
+  }
+}
