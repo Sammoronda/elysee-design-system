@@ -209,3 +209,7 @@ examples/               components.json.example
 studio/README.md        Theme tuning workflow
 test-app/               Next.js 15 demo
 ```
+
+## Codex-Cloud-Test
+
+Dieser Pull Request testet nur den Cloud-Bauweg und wird anschließend wieder geschlossen.
