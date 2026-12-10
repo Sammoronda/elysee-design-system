@@ -5,7 +5,7 @@ Bauer: codex
 - Branch: `ely-99901-cloud`
 - BASE-SHA (`origin/main`): `8aaaa9e5571586671c14442c19c572963b6cd5fa`
 - HEAD-SHA des Implementierungs-Commits vor diesem Completion-Commit: `2683f017defe738b590789f05a77dd37fc4008b4`
-- `git diff --shortstat origin/main...HEAD` vor diesem Completion-Commit: `1 file changed, 1 insertion(+)`
+- `git diff --shortstat origin/main...HEAD` einschließlich Completion-Datei: `2 files changed, 18 insertions(+)`
 
 ## Prüfbefehle und Ergebnisse
 
@@ -14,4 +14,4 @@ Bauer: codex
 - `git diff --check origin/main...HEAD`: erfolgreich; keine Whitespace-Fehler.
 - `git diff --numstat origin/main...HEAD`: 1 hinzugefügte, 0 entfernte Zeilen der Testdatei vor diesem Completion-Commit; Diff unter 1500 Zeilen.
 
-Die SHA- und Shortstat-Angaben beziehen sich auf den Implementierungsstand vor dem Commit dieser Datei, da der Completion-Commit seine eigene SHA nicht enthalten kann.
+Die HEAD-SHA bezeichnet den Implementierungsstand vor dem Completion-Commit, da dieser Commit seine eigene SHA nicht enthalten kann.
