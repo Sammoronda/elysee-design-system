@@ -1,1 +1,2 @@
 codex-selbsttest ELY-99908 20261210-190037
+NB-Test Runde 1
